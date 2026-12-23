@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-23T18:07:31.717068+00:00",
+  "store_name": "Guardistry & Co. LLC \u2014 Local-AI Security & Direct Catalog",
+  "compliance_policy": {
+    "retail_arbitrage_blocked": true,
+    "seller_of_record_required": true,
+    "blind_shipping_required": true,
+    "nevada_split_invoice_disclosure": "Guardistry & Co. LLC invoices 100% upfront strictly for pre-configured hardware kits and remote Letenel Core commissioning. Physical low-voltage cabling in Nevada is contracted and paid directly by the customer to an independent licensed NSCB C-2d contractor (NAC 624.200 / NRS 624.031). Optional software care is strictly self-monitored (outside PILB NRS 648)."
+  },
+  "approved_count": 5,
+  "items": [
+    {
+      "sku_code": "GD3-CAM-PRIV-4",
+      "title": "Private Starter 4-Cam Kit",
+      "subtitle": "Reolink 4K ColorX PoE + Letenel Core N100/Frigate Hub",
+      "category": "residential_security_camera_kit",
+      "track": "TRACK_B_D2C",
+      "fulfillment_mode": "OWNED_KIT",
+      "supplier_name": "Guardistry In-House Hardware Division",
+      "retail_price_usd": 1895.0,
+      "stripe_payment_link": "https://buy.stripe.com/28E3cuaxC9mO9P6ael1ck08",
+      "image_path": "assets/gd3_private_camera_lineup.png",
+      "description": "4-camera Reolink 4K ColorX PoE local-AI kit pre-paired with a Letenel Core N100/Frigate NVR hub and remote commissioning. Zero monthly cloud fees.",
+      "specs": {
+        "tier": "Residential / Private",
+        "cameras": "4x Reolink CX810 / RLC-811A 4K PoE",
+        "nvr": "Letenel Core N100 + Frigate + go2rtc Local AI Hub",
+        "est_c2d_install": "$450-$600 (paid directly to licensed NV C-2d installer)",
+        "ndaa_compliant": false,
+        "subtitle": "Reolink 4K ColorX PoE + Letenel Core N100/Frigate Hub"
+      },
+      "compliance_verified": true,
+      "net_margin_pct": 44.16
+    },
+    {
+      "sku_code": "GD3-CAM-PRIV-8",
+      "title": "Private Pro 8-Cam Kit",
+      "subtitle": "Reolink 4K + 180\u00b0 Panoramic PoE + Letenel Core N100/Frigate Hub",
+      "category": "residential_security_camera_kit",
+      "track": "TRACK_B_D2C",
+      "fulfillment_mode": "OWNED_KIT",
+      "supplier_name": "Guardistry In-House Hardware Division",
+      "retail_price_usd": 3295.0,
+      "stripe_payment_link": "https://buy.stripe.com/aFacN48pubuW5yQ2LT1ck09",
+      "image_path": "assets/gd3_private_camera_lineup.png",
+      "description": "8-camera Reolink 4K ColorX + Duo 3 16MP 180\u00b0 panoramic PoE kit with Letenel Core N100/Frigate NVR hub and remote commissioning. Full local ownership.",
+      "specs": {
+        "tier": "Residential / Private",
+        "cameras": "8x Reolink CX810 / Duo 3 PoE / RLC-811A",
+        "nvr": "Letenel Core N100 + Frigate + go2rtc Local AI Hub",
+        "est_c2d_install": "$800-$1,000 (paid directly to licensed NV C-2d installer)",
+        "ndaa_compliant": false,
+        "subtitle": "Reolink 4K + 180\u00b0 Panoramic PoE + Letenel Core N100/Frigate Hub"
+      },
+      "compliance_verified": true,
+      "net_margin_pct": 46.08
+    },
+    {
+      "sku_code": "GD3-CAM-COMM-8",
+      "title": "Commercial NDAA/TAA 8-Cam Kit",
+      "subtitle": "Hanwha Vision / Axis + Letenel Core Pro 1U Edge AI Hub",
+      "category": "commercial_security_camera_kit",
+      "track": "TRACK_B_D2C",
+      "fulfillment_mode": "OWNED_KIT",
+      "supplier_name": "Guardistry In-House Hardware Division",
+      "retail_price_usd": 9900.0,
+      "stripe_payment_link": "https://buy.stripe.com/dRm7sK7lq56ygduael1ck0a",
+      "image_path": "assets/gd3_commercial_camera_lineup.png",
+      "description": "NDAA/TAA-compliant 8-camera Hanwha Vision & Axis Communications commercial PoE suite with Letenel Core Pro 1U edge AI NVR and remote commissioning.",
+      "specs": {
+        "tier": "Commercial / NDAA",
+        "cameras": "8x Hanwha QNV-C8083R / PNM-C16083RVQ / Axis P3285-LVE",
+        "nvr": "Letenel Core Pro 1U Edge AI NVR",
+        "est_c2d_install": "$1,800-$2,200 (paid directly to licensed NV C-2d installer)",
+        "ndaa_compliant": true,
+        "subtitle": "Hanwha Vision / Axis + Letenel Core Pro 1U Edge AI Hub"
+      },
+      "compliance_verified": true,
+      "net_margin_pct": 31.26
+    },
+    {
+      "sku_code": "GD3-CAM-ENT-16",
+      "title": "Enterprise NDAA/TAA 16-Cam Kit",
+      "subtitle": "Hanwha Vision / Axis 360\u00b0 + Letenel Core Pro 1U Edge AI Hub",
+      "category": "commercial_security_camera_kit",
+      "track": "TRACK_B_D2C",
+      "fulfillment_mode": "OWNED_KIT",
+      "supplier_name": "Guardistry In-House Hardware Division",
+      "retail_price_usd": 17900.0,
+      "stripe_payment_link": "https://buy.stripe.com/3cI5kCdJObuW8L2fyF1ck0b",
+      "image_path": "assets/gd3_commercial_camera_lineup.png",
+      "description": "Enterprise-grade NDAA/TAA 16-camera Hanwha Vision & Axis 32MP 360\u00b0/ARTPEC-9 surveillance architecture with Letenel Core Pro 1U edge AI NVR.",
+      "specs": {
+        "tier": "Enterprise / NDAA",
+        "cameras": "16x Hanwha Vision / Axis P3285-LVE & P3738-PLE",
+        "nvr": "Letenel Core Pro 1U Edge AI NVR",
+        "est_c2d_install": "$3,200-$4,000 (paid directly to licensed NV C-2d installer)",
+        "ndaa_compliant": true,
+        "subtitle": "Hanwha Vision / Axis 360\u00b0 + Letenel Core Pro 1U Edge AI Hub"
+      },
+      "compliance_verified": true,
+      "net_margin_pct": 28.17
+    },
+    {
+      "sku_code": "GD3-CAM-LPR-ADDON",
+      "title": "Commercial LPR Add-On Kit",
+      "subtitle": "Hanwha PNO-A9081RLP 4K Road AI License Plate Recognition",
+      "category": "commercial_security_camera_kit",
+      "track": "TRACK_B_D2C",
+      "fulfillment_mode": "OWNED_KIT",
+      "supplier_name": "Guardistry In-House Hardware Division",
+      "retail_price_usd": 4450.0,
+      "stripe_payment_link": "https://buy.stripe.com/28EdR87lqcz0bXedqx1ck0c",
+      "image_path": "assets/gd3_commercial_camera_lineup.png",
+      "description": "NDAA/TAA-compliant Hanwha Vision PNO-A9081RLP 4K Road AI LPR/ANPR license-plate recognition camera add-on with remote Letenel Core integration.",
+      "specs": {
+        "tier": "Commercial LPR Add-On",
+        "cameras": "1x Hanwha PNO-A9081RLP 4K Road AI LPR/ANPR",
+        "nvr": "Remote integration into Letenel Core Pro NVR",
+        "est_c2d_install": "$450-$600 (paid directly to licensed NV C-2d installer)",
+        "ndaa_compliant": true,
+        "subtitle": "Hanwha PNO-A9081RLP 4K Road AI License Plate Recognition"
+      },
+      "compliance_verified": true,
+      "net_margin_pct": 25.32
+    }
+  ]
+}
