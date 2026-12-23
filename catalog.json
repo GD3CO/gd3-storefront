@@ -1,11 +1,14 @@
 {
-  "generated_at": "2026-12-23T18:07:31.717068+00:00",
-  "store_name": "Guardistry & Co. LLC \u2014 Local-AI Security & Direct Catalog",
+  "generated_at": "2026-12-23T18:15:13.483519+00:00",
+  "store_name": "Guardistry & Co. LLC — Local-AI Security & Direct Catalog",
   "compliance_policy": {
     "retail_arbitrage_blocked": true,
     "seller_of_record_required": true,
     "blind_shipping_required": true,
-    "nevada_split_invoice_disclosure": "Guardistry & Co. LLC invoices 100% upfront strictly for pre-configured hardware kits and remote Letenel Core commissioning. Physical low-voltage cabling in Nevada is contracted and paid directly by the customer to an independent licensed NSCB C-2d contractor (NAC 624.200 / NRS 624.031). Optional software care is strictly self-monitored (outside PILB NRS 648)."
+    "nevada_split_invoice_disclosure": "Guardistry & Co. LLC invoices 100% upfront strictly for pre-configured hardware kits and remote Letenel Core commissioning. Physical low-voltage cabling in Nevada is contracted and paid directly by the customer to an independent licensed NSCB C-2d contractor (NAC 624.200 / NRS 624.031). Optional software care is strictly self-monitored.",
+    "illustrative_render_caption": "Illustrative Guardistry studio render; actual kit hardware and appearance may vary.",
+    "third_party_hardware_warranty_disclosure": "Hardware in Guardistry kits is manufactured by third parties (Reolink for private kits; Hanwha Vision and Axis for commercial kits). All trademarks are the property of their respective owners. Guardistry & Co. LLC is an independent integrator and is not endorsed by, sponsored by, or affiliated with the named manufacturers. Warranty availability and terms vary by SKU and purchase channel.",
+    "nationwide_hardware_kit_disclaimer": "Guardistry sells pre-configured hardware kits with remote commissioning and self-monitored local-AI software. Installation requirements vary by state and locality; where a license is required, installation must be performed by a locally licensed contractor. Guardistry does not provide central-station alarm monitoring. License-plate recognition features must be used in compliance with applicable state and local laws."
   },
   "approved_count": 5,
   "items": [
@@ -30,12 +33,14 @@
         "subtitle": "Reolink 4K ColorX PoE + Letenel Core N100/Frigate Hub"
       },
       "compliance_verified": true,
-      "net_margin_pct": 44.16
+      "net_margin_pct": 44.16,
+      "image_caption": "Illustrative Guardistry studio render; actual kit hardware and appearance may vary.",
+      "warranty_disclosure": "Warranty availability and terms vary by SKU and purchase channel."
     },
     {
       "sku_code": "GD3-CAM-PRIV-8",
       "title": "Private Pro 8-Cam Kit",
-      "subtitle": "Reolink 4K + 180\u00b0 Panoramic PoE + Letenel Core N100/Frigate Hub",
+      "subtitle": "Reolink 4K + 180° Panoramic PoE + Letenel Core N100/Frigate Hub",
       "category": "residential_security_camera_kit",
       "track": "TRACK_B_D2C",
       "fulfillment_mode": "OWNED_KIT",
@@ -43,17 +48,19 @@
       "retail_price_usd": 3295.0,
       "stripe_payment_link": "https://buy.stripe.com/aFacN48pubuW5yQ2LT1ck09",
       "image_path": "assets/gd3_private_camera_lineup.png",
-      "description": "8-camera Reolink 4K ColorX + Duo 3 16MP 180\u00b0 panoramic PoE kit with Letenel Core N100/Frigate NVR hub and remote commissioning. Full local ownership.",
+      "description": "8-camera Reolink 4K ColorX + Duo 3 16MP 180° panoramic PoE kit with Letenel Core N100/Frigate NVR hub and remote commissioning. Full local ownership.",
       "specs": {
         "tier": "Residential / Private",
         "cameras": "8x Reolink CX810 / Duo 3 PoE / RLC-811A",
         "nvr": "Letenel Core N100 + Frigate + go2rtc Local AI Hub",
         "est_c2d_install": "$800-$1,000 (paid directly to licensed NV C-2d installer)",
         "ndaa_compliant": false,
-        "subtitle": "Reolink 4K + 180\u00b0 Panoramic PoE + Letenel Core N100/Frigate Hub"
+        "subtitle": "Reolink 4K + 180° Panoramic PoE + Letenel Core N100/Frigate Hub"
       },
       "compliance_verified": true,
-      "net_margin_pct": 46.08
+      "net_margin_pct": 46.08,
+      "image_caption": "Illustrative Guardistry studio render; actual kit hardware and appearance may vary.",
+      "warranty_disclosure": "Warranty availability and terms vary by SKU and purchase channel."
     },
     {
       "sku_code": "GD3-CAM-COMM-8",
@@ -76,12 +83,14 @@
         "subtitle": "Hanwha Vision / Axis + Letenel Core Pro 1U Edge AI Hub"
       },
       "compliance_verified": true,
-      "net_margin_pct": 31.26
+      "net_margin_pct": 31.26,
+      "image_caption": "Illustrative Guardistry studio render; actual kit hardware and appearance may vary.",
+      "warranty_disclosure": "Warranty availability and terms vary by SKU and purchase channel."
     },
     {
       "sku_code": "GD3-CAM-ENT-16",
       "title": "Enterprise NDAA/TAA 16-Cam Kit",
-      "subtitle": "Hanwha Vision / Axis 360\u00b0 + Letenel Core Pro 1U Edge AI Hub",
+      "subtitle": "Hanwha Vision / Axis 360° + Letenel Core Pro 1U Edge AI Hub",
       "category": "commercial_security_camera_kit",
       "track": "TRACK_B_D2C",
       "fulfillment_mode": "OWNED_KIT",
@@ -89,17 +98,19 @@
       "retail_price_usd": 17900.0,
       "stripe_payment_link": "https://buy.stripe.com/3cI5kCdJObuW8L2fyF1ck0b",
       "image_path": "assets/gd3_commercial_camera_lineup.png",
-      "description": "Enterprise-grade NDAA/TAA 16-camera Hanwha Vision & Axis 32MP 360\u00b0/ARTPEC-9 surveillance architecture with Letenel Core Pro 1U edge AI NVR.",
+      "description": "Enterprise-grade NDAA/TAA 16-camera Hanwha Vision & Axis 32MP 360°/ARTPEC-9 surveillance architecture with Letenel Core Pro 1U edge AI NVR.",
       "specs": {
         "tier": "Enterprise / NDAA",
         "cameras": "16x Hanwha Vision / Axis P3285-LVE & P3738-PLE",
         "nvr": "Letenel Core Pro 1U Edge AI NVR",
         "est_c2d_install": "$3,200-$4,000 (paid directly to licensed NV C-2d installer)",
         "ndaa_compliant": true,
-        "subtitle": "Hanwha Vision / Axis 360\u00b0 + Letenel Core Pro 1U Edge AI Hub"
+        "subtitle": "Hanwha Vision / Axis 360° + Letenel Core Pro 1U Edge AI Hub"
       },
       "compliance_verified": true,
-      "net_margin_pct": 28.17
+      "net_margin_pct": 28.17,
+      "image_caption": "Illustrative Guardistry studio render; actual kit hardware and appearance may vary.",
+      "warranty_disclosure": "Warranty availability and terms vary by SKU and purchase channel."
     },
     {
       "sku_code": "GD3-CAM-LPR-ADDON",
@@ -122,7 +133,33 @@
         "subtitle": "Hanwha PNO-A9081RLP 4K Road AI License Plate Recognition"
       },
       "compliance_verified": true,
-      "net_margin_pct": 25.32
+      "net_margin_pct": 25.32,
+      "image_caption": "Illustrative Guardistry studio render; actual kit hardware and appearance may vary.",
+      "warranty_disclosure": "Warranty availability and terms vary by SKU and purchase channel."
+    }
+  ],
+  "services": [
+    {
+      "name": "After-Hours AI Receptionist",
+      "status": "INQUIRY",
+      "contact": "mailto:john@gd3co.net?subject=AI%20Receptionist%20Demo"
+    },
+    {
+      "name": "GuardClock Time-Clock",
+      "status": "WAITLIST_ONLY_NOT_YET_AVAILABLE",
+      "label": "Waitlist only — not yet available.",
+      "contact": "mailto:john@gd3co.net?subject=GuardClock%20Waitlist"
+    },
+    {
+      "name": "StrataSignal B2B Prospecting & Enrichment",
+      "status": "WAITLIST_ONLY_NOT_YET_AVAILABLE",
+      "label": "Waitlist only — not yet available.",
+      "contact": "mailto:john@gd3co.net?subject=StrataSignal%20Waitlist"
+    },
+    {
+      "name": "Custom AI Automation, Storefronts & Faraday Cage Security Consulting",
+      "status": "INQUIRY",
+      "contact": "mailto:john@gd3co.net?subject=Custom%20AI%20Consultation"
     }
   ]
 }
